@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventory Management System</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="form_wrap">
+        
+        <header>
+            <div class="icon">
+                <i class="fa-solid fa-boxes-stacked"></i>
+            </div>
+            <h1>Inventory Management System</h1>
+        </header>
+
+        <form id="productForm">
+            <input type="text" placeholder="Product Name" id="name" required>
+
+            <input type="number" placeholder="Quantity" id="quantity" min="1" required>
+
+            <input type="number" placeholder="Unit Price ($)" id="price" min="0" step="0.01" required>
+
+            <select id="category" required>
+                <option value="" disabled selected>Select Category</option>
+                <option value="Electronics">Electronics</option>
+                <option value="Clothing">Clothing</option>
+                <option value="Food">Food</option>
+                <option value="Stationery">Stationery</option>
+                <option value="Other">Other</option>
+            </select>
+
+            <button type="submit" id="btnSubmit">Add Product</button>
+        </form>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>№</th>
+                    <th>Product Name</th>
+                    <th>Quantity</th>
+                    <th>Price ($)</th>
+                    <th>Category</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+
+            <tbody id="table_body"></tbody>
+        </table>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
